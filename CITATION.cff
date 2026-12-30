@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: If you use this software, please cite it as below.
+title: homonym
+abstract: "Tells apart files with the same name, with the shortest label that can only be of one of them, such as app/…/main.rs and web/…/main.rs"
+type: software
+authors:
+  - given-names: Fernando
+    family-names: Dilland
+    website: https://fernandodilland.com
+repository-code: https://github.com/fernandodilland/homonym
+license: MIT
+version: 1.0.0
+date-released: "2026-12-30"

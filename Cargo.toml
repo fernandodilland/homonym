@@ -1,0 +1,24 @@
+[package]
+name = "homonym"
+version = "1.0.0"
+edition = "2024"
+rust-version = "1.88"
+description = "Tells apart files with the same name, with the shortest label that can only be of one of them, such as app/…/main.rs and web/…/main.rs"
+authors = ["Fernando Dilland"]
+license = "MIT"
+repository = "https://github.com/fernandodilland/homonym"
+documentation = "https://docs.rs/homonym"
+readme = "README.md"
+keywords = ["path", "filename", "tabs", "disambiguate", "label"]
+categories = ["text-processing", "filesystem", "gui"]
+exclude = [".github/", "docs/"]
+
+[dev-dependencies]
+proptest = "1"
+
+[lints.rust]
+missing_docs = "warn"
+unsafe_code = "forbid"
+
+[lints.clippy]
+pedantic = { level = "warn", priority = -1 }
